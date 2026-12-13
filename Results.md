@@ -33,8 +33,9 @@ Dataset: 40,000 wines, 19 columns. All models use an 80/20 train/test split (`ra
 Blind ratings are essentially uncorrelated with price (0.035), but sighted ratings, where the taster knows what they are drinking, correlate with price at 0.432. Knowing the wine appears to change the rating, which is the main reason blind ratings were used for the models.
  
 ### 2.2 Full heatmap
- 
-**[INSERT IMAGE: `fig1_correlation_heatmap.png`, the correlation heatmap of all numeric features (Step 2)]**
+
+<img width="1289" height="990" alt="image" src="https://github.com/user-attachments/assets/cbc9a31c-9b86-45b5-9425-1f8d6aabccac" />
+
  
 What the heatmap shows:
  

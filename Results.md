@@ -52,8 +52,8 @@ What the heatmap shows:
  
 ### 3.1 Novice blind rating vs. true quality
  
-**[INSERT IMAGE: `fig2_novice_vs_true_quality.png`, actual vs. predicted scatter for the novice model (Step 3)]**
- 
+<img width="789" height="490" alt="image" src="https://github.com/user-attachments/assets/effad4f3-a68d-4e51-a76b-ddd68be8d762" />
+
 - Test MSE: **13.98**
 - Test R²: **0.423**
 - Test RMSE: **3.74 quality points**
@@ -62,7 +62,7 @@ A novice's blind rating explains a bit over 40% of the variation in true quality
  
 ### 3.2 Expert blind rating vs. true quality
  
-**[INSERT IMAGE: `fig3_expert_vs_true_quality.png`, actual vs. predicted scatter for the expert model (Step 4)]**
+<img width="790" height="490" alt="image" src="https://github.com/user-attachments/assets/a0d67132-dfc3-48f6-b407-fefae453685a" />
  
 - Test MSE: **4.72**
 - Test R²: **0.805**
@@ -76,8 +76,8 @@ Expert ratings explain about 80% of the variation in true quality, with the erro
  
 ### 4.1 Market features vs. price
  
-**[INSERT IMAGE: `fig4_market_features_vs_price.png`, actual vs. predicted price against region prestige, region terroir, and scarcity (Step 5)]**
- 
+<img width="1790" height="515" alt="image" src="https://github.com/user-attachments/assets/85e48c1b-5947-4b00-b75a-f90db6987fbd" />
+
 - Test MSE: **677.63**
 - Test R²: **0.285**
 - Test RMSE: **$26.03**
@@ -97,19 +97,19 @@ Things visible in the figure:
  
 ### 5.1 R²
  
-**[INSERT IMAGE: `fig5_r2_comparison.png`, R² bar chart comparing the three models (Step 6)]**
+<img width="989" height="490" alt="image" src="https://github.com/user-attachments/assets/98440b6c-8cb2-45e7-91f5-9e3e1e864609" />
  
 Expert (0.805) is far ahead of novice (0.423), and the price model (0.285) is the weakest.
  
 ### 5.2 Test MSE
  
-**[INSERT IMAGE: `fig6_mse_comparison.png`, test MSE bar chart (Step 6.1)]**
+<img width="992" height="490" alt="image" src="https://github.com/user-attachments/assets/e46df0fb-d1eb-4fd4-833a-3071f2399b25" />
  
 The price model has a much larger MSE (677.63) than either quality model, but this is because it is measured in dollars squared while the quality models are in points squared. MSE can't be compared directly across targets with different units, so we compare the models using scaled RMSE.
  
 ### 5.3 RMSE and scaled RMSE
  
-**[INSERT IMAGE: `fig7_rmse_and_scaled_rmse.png`, absolute RMSE and scaled RMSE side by side (Step 6.2)]**
+<img width="1790" height="590" alt="image" src="https://github.com/user-attachments/assets/0e341d46-8ff4-4276-a599-f497e2f3a011" />
  
 | Model | Test RMSE | Scaled RMSE (RMSE ÷ target SD) |
 | --- | --- | --- |
@@ -125,7 +125,7 @@ Scaled RMSE expresses each model's error as a fraction of the natural spread of 
  
 To test the expert model another way, we labeled wines with a true quality of **80 or above** as *High Quality* and the rest as *Standard Quality*. We then applied the same cut-off to the model's predicted values and compared the labels.
  
-**[INSERT IMAGE: `fig8_confusion_matrix.png`, confusion matrix (Step 6.5)]**
+<img width="576" height="490" alt="image" src="https://github.com/user-attachments/assets/ce8683c4-5918-4347-9a52-a156e132181f" />
  
 | | Predicted Standard | Predicted High |
 | --- | --- | --- |
@@ -146,8 +146,8 @@ To test the expert model another way, we labeled wines with a true quality of **
  
 ## 7. Interactive Predictor
  
-**[INSERT IMAGE: a screenshot of the Step 7 widgets in Colab, showing the Quality Predictor and the Market Price Predictor with a prediction displayed. Take this one yourself from the notebook.]**
- 
+<img width="1193" height="207" alt="image" src="https://github.com/user-attachments/assets/f5d7dc4a-f2f9-4ef0-bd8b-cda66a1ecd4a" />
+
 The notebook's interactive tool lets a user:
  
 - Select **Novice** or **Expert** and slide a rating from 70 to 100 to get a predicted true quality.
